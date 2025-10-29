@@ -1,0 +1,16 @@
+﻿<Window x:Class="WpfApp3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox Name="X" HorizontalAlignment="Center" Margin="0,136,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" TextChanged="X_TextChanged"/>
+        <Button Content="Na Fahrenheity" HorizontalAlignment="Left" Margin="297,201,0,0" VerticalAlignment="Top" Click="fahrenheit"/>
+        <Button Content="Na Celsjusze" HorizontalAlignment="Left" Margin="438,201,0,0" VerticalAlignment="Top" Click="celsius"/>
+        <Label Name="label" Content="Label" HorizontalAlignment="Center" Margin="0,252,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.323,-0.278"/>
+
+    </Grid>
+</Window>
